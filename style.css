@@ -1,0 +1,8 @@
+* {
+  font-family: "Figtree", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-align: center;    /* Centers text/inline elements horizontally */
+  align-content: center; /* Centers content vertically inside a block container */
+}
